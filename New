@@ -1,0 +1,25 @@
+-------------------------------------------------------
+| Header: Logo | Navigation (Studio | Fame | Pricing)|
+-------------------------------------------------------
+| Left Sidebar: Prompt Categories                   |
+|  - Funny   |  Baby   |  Royal   | Fantasy        |
+|  - Motivational | Viral                            |
+-------------------------------------------------------
+| Main Content Area: Template + Video Generator     |
+|                                                   |
+| [Prompt Input Box]   [Prompt Magic Button]        |
+|                                                   |
+| [Template Grid]                                   |
+|   - Thumbnails for all templates (20+)           |
+|   - Free templates: 6-sec preview + lock overlay |
+|   - Paid templates: full preview + download btn  |
+|                                                   |
+| [Video Preview Area]                              |
+|   - Shows dummy video for selected template       |
+|   - Disabled for non-logged-in/free-limit users  |
+|                                                   |
+| [Generate Button]                                 |
+|   - Disabled if not logged in or free limit      |
+-------------------------------------------------------
+| Footer: About | Contact | Social Links           |
+-------------------------------------------------------
